@@ -102,3 +102,16 @@
 - Основная сборка: [PR #27](https://github.com/HRAKEH/seller_analytics_bot/pull/27) влит в main, коммит `d8ffacf57fcfb60a7c283cb3302c2f640e6fb7f1`. [CI](https://github.com/HRAKEH/seller_analytics_bot/actions/runs/47039166364): 964 теста, release audit и preflight успешны.
 - Перенос в тарифы: [Start #4](https://github.com/HRAKEH/sellerbot-start/pull/4), [Pro #4](https://github.com/HRAKEH/sellerbot-pro/pull/4), [Business #6](https://github.com/HRAKEH/sellerbot-business-/pull/6). Включены предыдущие исправления тарифов от 30 ноября; статус CI и слияния сверять по этим PR.
 - Реальные ответы API после обновления и деплой Bothost не проверены. Рабочие данные и конфигурацию не меняли; валютные формулы не изменены. Следующий шаг — подтвердить обновление на хостинге и повторные загрузки остатков/поставок, оценить фактическую частоту 429.
+
+## Сверка 2026-12-07 — подтверждённые изменения GitHub
+
+Источник: прямой запрос GitHub commit history и Actions по четырём репозиториям SellerBot; дата актуализации 2026-12-07 UTC.
+
+- Основной репозиторий HRAKEH/seller_analytics_bot: PR #27 влит в main, commit [d8ffacf](https://github.com/HRAKEH/seller_analytics_bot/commit/d8ffacf57fcfb60a7c283cb3302c2f640e6fb7f1). Тема: снижение Ozon 429 и исправление частичной загрузки остатков/поставок Яндекс Маркета.
+- Start: PR #4 влит, commit [0b3355e](https://github.com/HRAKEH/sellerbot-start/commit/0b3355e06bc691543e7aa1ea78e2a99ca49195b8).
+- Pro: PR #4 влит, commit [cd68eee](https://github.com/HRAKEH/sellerbot-pro/commit/cd68eee43b2e637a28b86708853b9946f56fe493).
+- Business: PR #6 влит, commit [76cb42d](https://github.com/HRAKEH/sellerbot-business-/commit/76cb42d6928fa12e2dc069cd61a382af69f2d2c4).
+- Для всех четырёх merge-коммитов GitHub Actions CI возвращает completed/success. Это подтверждает CI этих коммитов, но не реальную работу API или обновление Bothost.
+- Приоритет из задачи 2026-12-03 сохраняется: Ozon rate-limit и загрузка остатков/поставок ЯМ. Денежные формулы и расхождения с кабинетами данным изменением не исправлялись.
+- Репозитории zdrava-analytics-bot и news_bot: последние доступные коммиты по-прежнему от 9 и 23 ноября; новые изменения в GitHub не обнаружены. Это не доказывает отсутствие изменений в локальных файлах, Apps Script или на хостинге.
+- Источники: GitHub commit history и Actions, проверены в текущем запуске. Полные разговоры, рабочие кабинеты, Bothost, живые API, сайты и Apps Script не проверены. Не считать все чаты прочитанными.
