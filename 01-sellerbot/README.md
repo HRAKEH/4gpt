@@ -37,3 +37,14 @@
 - Основная сборка: [PR #27](https://github.com/HRAKEH/seller_analytics_bot/pull/27) влит в main, коммит `d8ffacf57fcfb60a7c283cb3302c2f640e6fb7f1`. [CI](https://github.com/HRAKEH/seller_analytics_bot/actions/runs/47039166364): 964 теста, release audit и preflight успешны.
 - Перенос в тарифы: [Start #4](https://github.com/HRAKEH/sellerbot-start/pull/4), [Pro #4](https://github.com/HRAKEH/sellerbot-pro/pull/4), [Business #6](https://github.com/HRAKEH/sellerbot-business-/pull/6). Включены предыдущие исправления тарифов от 30 ноября; статус CI и слияния сверять по этим PR.
 - Реальные ответы API после обновления и деплой Bothost не проверены. Рабочие данные и конфигурацию не меняли; валютные формулы не изменены. Следующий шаг — подтвердить обновление на хостинге и повторные загрузки остатков/поставок, оценить фактическую частоту 429.
+
+## Проверка 2026-12-07 — merge и CI
+
+По GitHub main:
+- Core PR #27 — merged: [d8ffacf](https://github.com/HRAKEH/seller_analytics_bot/commit/d8ffacf57fcfb60a7c283cb3302c2f640e6fb7f1).
+- Start PR #4 — merged: [0b3355e](https://github.com/HRAKEH/sellerbot-start/commit/0b3355e06bc691543e7aa1ea78e2a99ca49195b8).
+- Pro PR #4 — merged: [cd68eee](https://github.com/HRAKEH/sellerbot-pro/commit/cd68eee43b2e637a28b86708853b9946f56fe493).
+- Business PR #6 — merged: [76cb42d](https://github.com/HRAKEH/sellerbot-business-/commit/76cb42d6928fa12e2dc069cd61a382af69f2d2c4).
+- GitHub Actions CI для каждого из этих merge-коммитов: completed / success.
+
+Изменения предназначены для ограничения повторных Ozon 429 и исправления частичной загрузки остатков/поставок Яндекс Маркета. Реальное поведение после обновления не проверено: доступ к Bothost, кабинетам и API в этом запуске не использовался. Остаются отдельные задачи сверки финансовых формул, отмен и фактических метрик с кабинетами; этот merge не считать их решением.
